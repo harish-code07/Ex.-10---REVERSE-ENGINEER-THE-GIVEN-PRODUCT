@@ -31,8 +31,11 @@
   ###   ●	Open the file from the USB storage and select the Print option.
 
 ## Input:
+<img width="1240" height="852" alt="Screenshot 2026-11-30 154116" src="https://github.com/user-attachments/assets/e8f0c8f0-fa0d-4de7-ab39-985094d1fa68" />
+
 
 ### Output:
+<img width="812" height="782" alt="Screenshot 2026-11-29 205353" src="https://github.com/user-attachments/assets/dd5042ad-f026-4c4e-9f38-16d4eb4ca108" />
 
 
 ### Name: Harish Bakavadh J
